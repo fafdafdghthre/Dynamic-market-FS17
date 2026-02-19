@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="37">
+    <title>Dynamic Market Prices</title>
+    <description>Seasonal + Supply/Demand Market System</description>
+    <author>YourName</author>
+    <version>1.0.0.0</version>
+
+    <extraSourceFiles>
+        <sourceFile filename="dynamicMarket.lua"/>
+    </extraSourceFiles>
+</modDesc>
